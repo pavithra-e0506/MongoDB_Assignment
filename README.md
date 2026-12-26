@@ -764,7 +764,6 @@ db.vehicles.find({
 }).pretty()
 ```
 
-<img width="1087" height="836" alt="Screenshot 2026-12-26 080106" src="https://github.com/user-attachments/assets/50f27808-7620-435c-a31c-4b1dbf9c9ad7" />
 <img width="742" height="631" alt="Screenshot 2026-12-26 080159" src="https://github.com/user-attachments/assets/5143e835-484e-48a1-abd2-02901ad9287b" />
 <img width="1042" height="872" alt="Screenshot 2026-12-26 080218" src="https://github.com/user-attachments/assets/a9185569-b579-43a4-824f-e51d64ab9262" />
 
