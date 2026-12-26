@@ -227,14 +227,21 @@ db.vehicles.insertMany([
     }
 ])
 
-db.vehicles.countDocuments()
-db.vehicles.find()
 ```
 
 <img width="923" height="965" alt="Screenshot 2026-12-26 070953" src="https://github.com/user-attachments/assets/e40d8ba0-8a00-4090-b9ea-50e3b3189267" />
 <img width="951" height="962" alt="Screenshot 2026-12-26 071011" src="https://github.com/user-attachments/assets/c755b69f-f6bc-44a4-9b24-f27ef9d6aa15" />
 <img width="990" height="951" alt="Screenshot 2026-12-26 071026" src="https://github.com/user-attachments/assets/f7ef01e4-0c90-46c4-a3c5-635b8442d361" />
 <img width="972" height="910" alt="Screenshot 2026-12-26 071055" src="https://github.com/user-attachments/assets/b4c98ff6-09bd-495d-aeda-c116e8850808" />
+
+**Verify:**
+```javascript
+
+db.vehicles.find()
+db.vehicles.countDocuments()
+```
+
+
 <img width="936" height="938" alt="Screenshot 2026-12-26 071343" src="https://github.com/user-attachments/assets/b8455775-a4cd-4152-b034-4d5d634b9f89" />
 <img width="938" height="928" alt="Screenshot 2026-12-26 071507" src="https://github.com/user-attachments/assets/5cb5a270-815d-4359-8ff2-f9e83206ae82" />
 <img width="928" height="941" alt="Screenshot 2026-12-26 071530" src="https://github.com/user-attachments/assets/36f1a6df-b8c1-457b-be8e-258069d7b777" />
@@ -248,15 +255,14 @@ db.vehicles.find()
 ```javascript
 db.vehicles.findOne({ vehicleId: "V105" })
 ```
+<img width="917" height="337" alt="Screenshot 2026-12-26 071616" src="https://github.com/user-attachments/assets/0d98b227-d5ce-41cd-8685-e7c361da2bdf" />
 
 In MongoDB Compass, use this filter:
 
 ```javascript
 { vehicleId: "V105" }
 ```
-
-<img width="917" height="337" alt="Screenshot 2026-12-26 071616" src="https://github.com/user-attachments/assets/0d98b227-d5ce-41cd-8685-e7c361da2bdf" />
-
+<img width="1350" height="487" alt="Screenshot 2026-12-26 091656" src="https://github.com/user-attachments/assets/14578880-5c24-43a9-9cf2-590a9e967620" />
 
 **Expected:** V105 – Creta document is displayed.
 
